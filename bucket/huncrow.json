@@ -1,0 +1,45 @@
+{
+    "version": "0.4.2",
+    "description": "A fast, lightweight native code editor built in Go with no WebView.",
+    "homepage": "https://huncrow.com",
+    "license": "AGPL-3.0-only",
+    "notes": "Huncrow is installed via Scoop. Run 'scoop update huncrow' to upgrade.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Licoy/huncrow/releases/download/v0.4.2/huncrow-0.4.2-windows-amd64-portable.zip",
+            "hash": "0d7863b531005d5ed90b8a15222422d95440c9b9791e6d320c2350533fd15bd7"
+        },
+        "arm64": {
+            "url": "https://github.com/Licoy/huncrow/releases/download/v0.4.2/huncrow-0.4.2-windows-arm64-portable.zip",
+            "hash": "dea583a4977de6785d0baa0a783eebaa3039f065ea3819dccacbd0a83fd226b6"
+        }
+    },
+    "bin": [
+        [
+            "Huncrow.exe",
+            "huncrow"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Huncrow.exe",
+            "Huncrow"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Licoy/huncrow"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Licoy/huncrow/releases/download/v$version/huncrow-$version-windows-amd64-portable.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/Licoy/huncrow/releases/download/v$version/huncrow-$version-windows-arm64-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
